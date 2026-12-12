@@ -25,8 +25,7 @@
   <img src="./assets/synapse-sim.svg" width="100%" alt="My animated synaptic vesicle lab: a C++ model sketch, gold synaptic vesicles, purple synapsin, and the presynaptic active zone" />
 </picture>
 
-<sub>An animated illustration of my research world — code, motion, and geometry are conceptual, not simulation results.</sub><br />
-[🔎 Open the lab in full size](./assets/synapse-sim.svg)
+<sub>An animated illustration of my research world — code, motion, and geometry are conceptual, not simulation results.</sub>
 
 <br />
 
@@ -54,6 +53,8 @@ I like switching between a noisy trajectory, a Git lesson, and a sketch for Inst
 ### 🔬 Small vesicles. Big mathematical questions.
 
 My doctoral research focuses on mechanistic models of **synaptic-vesicle motion and organization**, including **synapsin-mediated interactions**. **SimulationSV** is my doctoral research codebase, currently under research development.
+
+[![Read the bioRxiv preprint by Akbari, Shupliakov, and Jamali: Electrostatic–hydrophobic cooperation in the mesoscale assembly of synapsin and synaptic vesicles](./assets/synapsin-preprint.svg)](https://sciety.org/articles/activity/10.64898/2026.11.12.766173)
 
 The questions I keep coming back to:
 
