@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="46" viewBox="0 0 172 46" role="img" aria-labelledby="title">
+  <title id="title">Download Persian CV (PDF)</title>
+  <rect x="1" y="1" width="170" height="44" rx="8" fill="#104537" stroke="#AF935E" stroke-width="2"/>
+  <path d="M25 14v13m-5-5 5 5 5-5m-13 9h16" fill="none" stroke="#E1C790" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="43" y="28.5" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Persian CV</text>
+  <text x="145" y="27" text-anchor="middle" fill="#F0DBAB" font-family="system-ui, sans-serif" font-size="10" font-weight="700">PDF</text>
+</svg>

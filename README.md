@@ -13,7 +13,10 @@
 
 [🧑‍💼 LinkedIn](https://www.linkedin.com/in/shokoofeh-akbari) · [📫 Email](mailto:roz1996akbari@gmail.com)  · [🌙 Instagram](https://www.instagram.com/shokoofeh.akbari_com)
 
-**Download my CV** · [English PDF](https://github.com/shokoofe-akbari/Shokoofe-Akbari/raw/refs/heads/master/cv/Shokoofeh_Akbari_CV_EN.pdf) · [Persian PDF](https://github.com/shokoofe-akbari/Shokoofe-Akbari/raw/refs/heads/master/cv/Shokoofeh_Akbari_CV_FA.pdf)
+### Download my CV
+
+[![Download English CV (PDF)](./assets/download-cv-en.svg)](https://github.com/shokoofe-akbari/Shokoofe-Akbari/raw/refs/heads/master/cv/Shokoofeh_Akbari_CV_EN.pdf)
+[![Download Persian CV (PDF)](./assets/download-cv-fa.svg)](https://github.com/shokoofe-akbari/Shokoofe-Akbari/raw/refs/heads/master/cv/Shokoofeh_Akbari_CV_FA.pdf)
 
 <br />
 
@@ -37,7 +40,7 @@ Hi! I'm **Shokoofeh Akbari**, a **PhD Candidate in Applied Mathematics** working
 
 My main research obsession is the **synaptic vesicle cycle**: how tiny biological agents move, interact, organize, and give rise to behavior we can study through models. I work with **agent-based modeling, stochastic simulation, and scientific computing**, mainly in **C++ and Python**.
 
-Around that core, there is usually a workshop to design, an AI idea to test, a workflow to automate, a piece of content to create, or a mathematical explanation to refine. I enjoy connecting the pieces. 🧩
+I like switching between a noisy trajectory, a Git lesson, and a sketch for Instagram. In all three, I'm looking for the moment when something complicated finally makes sense. 🧩
 
 > **Curiosity keeps the tabs open. Attention to detail makes the work useful.**
 
@@ -106,7 +109,7 @@ This is where the question changes from **“where did the particles go?”** to
 ### 🎒 Also on the workbench
 
 - [**Git & GitHub Workshop**](https://github.com/shokoofe-akbari/GitAndGitHubWorkshop) — a cheat sheet, Persian contribution and licensing guides, README guidance, and a reusable GitHub Actions prompt. Teaching real collaboration, one practical question at a time.
-- [**Wealth Scenario Simulator**](https://github.com/shokoofe-akbari/wealth-app) — an educational React interface for compound growth, scenario assumptions, and uncertainty. A side quest in making mathematical models explorable.
+- [**Wealth Scenario Simulator**](https://github.com/shokoofe-akbari/wealth-app-deploy) — an educational React interface for compound growth, scenario assumptions, and uncertainty. A side quest in making mathematical models explorable.
 - [**Mathematical modeling notes**](https://github.com/shokoofe-akbari/MyArticles) — LaTeX sources on reaction–diffusion modeling and cellular dynamics. Ideas deserve clear equations and readable pages. ✍️
 
 ## How I work
@@ -119,6 +122,8 @@ This is where the question changes from **“where did the particles go?”** to
 **Stochastic simulations. Deliberate decisions.**
 
 I make assumptions explicit, design computational experiments, and connect conclusions to inspectable evidence. Numerical stability, observable convergence, and biological interpretation each need their own checks. AI helps me explore and document ideas while the reasoning stays accountable.
+
+When a pattern changes with the timestep, that's where my questions start.
 
 ### 🔎 Little things that get my attention
 
@@ -162,7 +167,7 @@ I am the **co-founder of [BugCharm](https://bugcharm.com/)**, where I develop ed
 
 I also taught **AI fundamentals** in collaboration with **[Bishtar Az Yek Nafar](https://bishtarazyek.com/)**. The recorded course is included in its School for Instructors, Business School, and Business Plus programs.
 
-I also serve as **Secretary of the Applied Mathematics Student Scientific Association at Tarbiat Modares University**, helping prepare scientific, educational, and cultural content for the university community.
+I serve as **Secretary-General of the Student Scientific Associations** at the Faculty of Mathematical Sciences, Tarbiat Modares University. I previously served as Secretary of the Applied Mathematics Student Scientific Association, where I prepared scientific, educational, and cultural content for the university community.
 
 On [**Instagram**](https://www.instagram.com/shokoofeh.akbari_com), I create dark-themed educational content about **mathematical modeling, simulation, AI, and digital twins**. The same attention I bring to a numerical experiment also finds its way into a diagram, a slide, and an explanation. 🎨
 
