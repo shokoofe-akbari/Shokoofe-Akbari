@@ -3,7 +3,7 @@
 
 # Hey, I'm Shokoofeh! 👋
 
-### 🧠 Applied mathematician · 💻 Scientific programmer · 🚀 Educator & builder
+### 💻 Scientific programmer · 🧠 Applied mathematician · 🚀 Educator & builder
 
 **PhD Candidate in Applied Mathematics @ Tarbiat Modares University**
 
@@ -17,6 +17,10 @@
 
 [![Download English CV (PDF)](./assets/download-cv-en.svg)](https://github.com/shokoofe-akbari/Shokoofe-Akbari/raw/refs/heads/master/cv/Shokoofeh_Akbari_CV_EN.pdf)
 [![Download Persian CV (PDF)](./assets/download-cv-fa.svg)](https://github.com/shokoofe-akbari/Shokoofe-Akbari/raw/refs/heads/master/cv/Shokoofeh_Akbari_CV_FA.pdf)
+
+![My coding stack: C++ for simulation, Python for trajectory analysis, and TypeScript and React for interactive web apps](./assets/coding-stack.svg)
+
+[C++ · SimulationSV](#research-mode) · [Python · 3DSimDataProcessor](https://github.com/shokoofe-akbari/3DSimDataProcessor) · [TypeScript/React · Git State Lab](https://github.com/shokoofe-akbari/git-portal-lab-github)
 
 <br />
 
@@ -53,8 +57,6 @@ I like switching between a noisy trajectory, a Git lesson, and a sketch for Inst
 ### 🔬 Small vesicles. Big mathematical questions.
 
 My doctoral research focuses on mechanistic models of **synaptic-vesicle motion and organization**, including **synapsin-mediated interactions**. **SimulationSV** is my doctoral research codebase, currently under research development.
-
-[![Read the bioRxiv preprint by Akbari, Shupliakov, and Jamali: Electrostatic–hydrophobic cooperation in the mesoscale assembly of synapsin and synaptic vesicles](./assets/synapsin-preprint.svg)](https://sciety.org/articles/activity/10.64898/2026.11.12.766173)
 
 The questions I keep coming back to:
 
