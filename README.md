@@ -18,7 +18,7 @@
 [![Download English CV (PDF)](./assets/download-cv-en.svg)](https://github.com/shokoofe-akbari/Shokoofe-Akbari/raw/refs/heads/master/cv/Shokoofeh_Akbari_CV_EN.pdf)
 [![Download Persian CV (PDF)](./assets/download-cv-fa.svg)](https://github.com/shokoofe-akbari/Shokoofe-Akbari/raw/refs/heads/master/cv/Shokoofeh_Akbari_CV_FA.pdf)
 
-![My coding stack: C++ for simulation, Python and R for data analysis, and MATLAB and NetLogo for scientific modeling](./assets/coding-stack.svg)
+![My coding stack: C++ for scientific modeling, Python for machine learning and AI, R for data analysis, NetLogo for agent-based simulation, and MATLAB for dynamical systems](./assets/coding-stack.svg)
 
 **Featured public project:** [3DSimDataProcessor · Python toolkit for 3D simulation trajectory analysis](https://github.com/shokoofe-akbari/3DSimDataProcessor)
 
