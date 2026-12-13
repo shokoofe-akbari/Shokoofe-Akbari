@@ -11,7 +11,7 @@
 
 [My world](#my-world) · [Research](#research-mode) · [Projects](#things-i-build) · [My process](#how-i-work) · [Connect](#say-hello)
 
-[🧑‍💼 LinkedIn](https://www.linkedin.com/in/shokoofeh-akbari) · [📫 Email](mailto:roz1996akbari@gmail.com)  · [🌙 Instagram](https://www.instagram.com/shokoofeh.akbari_com)
+[🧑‍💼 LinkedIn](https://www.linkedin.com/in/shokoofeh-akbari) · [📫 Email](mailto:roz1996akbari@gmail.com) · [🌙 Instagram](https://www.instagram.com/shokoofeh.akbari_com) · [🆔 ORCID](https://orcid.org/0009-0007-5009-9503)
 
 ### Download my CV
 
