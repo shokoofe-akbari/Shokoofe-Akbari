@@ -3,7 +3,7 @@
 
 # Hey, I'm Shokoofeh! 👋
 
-### 💻 Scientific programmer · 🧠 Applied mathematician · 🚀 Educator & builder
+### 💻 Scientific programmer · 🧠 Scientific digital twin designer · 🚀 Educator & builder
 
 **PhD Candidate in Applied Mathematics @ Tarbiat Modares University**
 
@@ -18,9 +18,9 @@
 [![Download English CV (PDF)](./assets/download-cv-en.svg)](https://github.com/shokoofe-akbari/Shokoofe-Akbari/raw/refs/heads/master/cv/Shokoofeh_Akbari_CV_EN.pdf)
 [![Download Persian CV (PDF)](./assets/download-cv-fa.svg)](https://github.com/shokoofe-akbari/Shokoofe-Akbari/raw/refs/heads/master/cv/Shokoofeh_Akbari_CV_FA.pdf)
 
-![My coding stack: C++ for simulation, Python for trajectory analysis, and TypeScript and React for interactive web apps](./assets/coding-stack.svg)
+![My coding stack: C++ for simulation, Python and R for data analysis, and MATLAB and NetLogo for scientific modeling](./assets/coding-stack.svg)
 
-[C++ · SimulationSV](#research-mode) · [Python · 3DSimDataProcessor](https://github.com/shokoofe-akbari/3DSimDataProcessor) · [TypeScript/React · Git State Lab](https://github.com/shokoofe-akbari/git-portal-lab-github)
+[C++ · SimulationSV](#research-mode) · [Python · 3DSimDataProcessor](https://github.com/shokoofe-akbari/3DSimDataProcessor)
 
 <br />
 
@@ -166,7 +166,7 @@ I am deepening my LLM knowledge through coursework and practical exercises, expl
 
 ###  🌙 Science content · 🎓 Academic community
 
-I am the **co-founder of [BugCharm](https://bugcharm.com/)**, where I develop educational content and work on workflow automation. I teach **Git, GitHub, and artificial intelligence**, and enjoy building learning experiences that make complicated ideas click.
+I am the **co-founder and CEO of [BugCharm](https://bugcharm.com/)**, where I develop educational content and work on workflow automation. I teach **Git, GitHub, and artificial intelligence**, and enjoy building learning experiences that make complicated ideas click.
 
 I also taught **AI fundamentals** in collaboration with **[Bishtar Az Yek Nafar](https://bishtarazyek.com/)**. The recorded course is included in its School for Instructors, Business School, and Business Plus programs.
 
