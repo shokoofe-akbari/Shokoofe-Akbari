@@ -20,7 +20,9 @@
 
 ![My coding stack: C++ for simulation, Python and R for data analysis, and MATLAB and NetLogo for scientific modeling](./assets/coding-stack.svg)
 
-[C++ · SimulationSV](#research-mode) · [Python · 3DSimDataProcessor](https://github.com/shokoofe-akbari/3DSimDataProcessor)
+**Featured public project:** [3DSimDataProcessor · Python toolkit for 3D simulation trajectory analysis](https://github.com/shokoofe-akbari/3DSimDataProcessor)
+
+**Doctoral research:** [SimulationSV · C++ agent-based simulation of synaptic vesicles](#research-mode)
 
 <br />
 
@@ -101,7 +103,7 @@ Built around the questions that come up in my **Git & GitHub workshop**. Because
 
 ### 📊 3D Simulation Data Processor — coordinates with a story
 
-[**3DSimDataProcessor**](https://github.com/shokoofe-akbari/3DSimDataProcessor) contains Python scripts for particle trajectories, step-size distributions, density maps, correlations, and scientific plots. An early public tool from my simulation-analysis work.
+[**3DSimDataProcessor**](https://github.com/shokoofe-akbari/3DSimDataProcessor) is my public Python toolkit for analyzing simulated three-dimensional particle motion. It computes step-size distributions, spatial density maps, and correlations, and exports trajectory plots and other figures to PDF. These analyses help interpret particle-based biological simulations.
 
 This is where the question changes from **“where did the particles go?”** to **“what does that movement tell us?”**
 
