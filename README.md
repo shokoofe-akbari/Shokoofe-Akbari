@@ -113,11 +113,13 @@ This is where the question changes from **“where did the particles go?”** to
 
 [📂 Explore the code](https://github.com/shokoofe-akbari/3DSimDataProcessor)
 
-### COVID-19 Data Visualization & Network Analysis (2020)
+### [COVID-19 Data Visualization & Network Analysis (2020)](https://github.com/shokoofe-akbari/covid19-r-portfolio)
 
 An academic R project exploring historical case, recovery, and mortality data through comparative visualizations and a directed travel network. I used ggplot2 and igraph to explore network centrality and community structure.
 
 `R` · `R Markdown` · `ggplot2` · `igraph`
+
+[Explore the reproducible analysis](https://github.com/shokoofe-akbari/covid19-r-portfolio)
 
 ### 🎒 Also on the workbench
 
