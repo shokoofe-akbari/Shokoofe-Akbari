@@ -83,6 +83,8 @@ My research connects **mathematical assumptions → simulation behavior → obse
 
 [**TMU-Thesis-Template**](https://github.com/shokoofe-akbari/TMU-Thesis-Template) is a maintained LaTeX system for MSc and PhD theses: Persian typesetting, mathematical environments, bibliography options, build scripts, CI, and versioned releases.
 
+I also use LaTeX and XePersian for writing and editing my doctoral dissertation, preparing scientific manuscripts with equations, figures and tables, managing BibTeX/BibLaTeX references, translating mathematical books, and maintaining bilingual CVs. Git and GitHub Actions support version-controlled document builds.
+
 **My part:** technical maintenance and extension, while preserving the original authors' credit and third-party notices.
 
 **The details I care about:** theorem environments, bibliography behavior, build reliability, and instructions that students can actually follow.
