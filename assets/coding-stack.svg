@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="204" viewBox="0 0 520 204" role="img" aria-labelledby="title">
   <title id="title">My coding stack</title>
-  <rect x="1" y="1" width="518" height="202" rx="12" fill="#122B25" stroke="#AF935E" stroke-width="2"/>
-  <path d="M22 19l-5 5 5 5m12-10 5 5-5 5m-4-10-4 10" fill="none" stroke="#DEBF84" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M17 41h486" stroke="#527166"/>
+  <rect x="1" y="1" width="518" height="202" rx="12" fill="#12162B" stroke="#6777B0" stroke-width="2"/>
+  <path d="M22 19l-5 5 5 5m12-10 5 5-5 5m-4-10-4 10" fill="none" stroke="#C8A2FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 41h486" stroke="#303B60"/>
 
   <g font-family="ui-monospace, Consolas, monospace">
-    <text x="54" y="29" fill="#DEBF84" font-size="16" font-weight="700">My coding stack</text>
+    <text x="54" y="29" fill="#C8A2FF" font-size="16" font-weight="700">My coding stack</text>
 
-    <g fill="#B5E4D0" font-weight="700" font-size="17">
+    <g fill="#53D8FF" font-weight="700" font-size="17">
       <text x="24" y="65">C++</text>
       <text x="24" y="95">Python</text>
       <text x="24" y="125">R</text>
       <text x="24" y="155">NetLogo</text>
       <text x="24" y="185">MATLAB</text>
     </g>
-    <g fill="#F5F1E7" font-size="17">
+    <g fill="#F4F7FF" font-size="17">
       <text x="224" y="65">Scientific modeling</text>
       <text x="224" y="95">Machine learning &amp; AI</text>
       <text x="224" y="125">Data analysis</text>
