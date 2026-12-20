@@ -213,3 +213,12 @@ I welcome **research collaborations and specialized opportunities** in computati
 <sub>A busy workbench. A curious mind. Details included. ✨</sub>
 
 </div>
+
+## Research activity
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/research-activity-2026-mobile.svg" />
+  <img src="./assets/research-activity-2026.svg" width="100%" alt="GitHub activity from Sep 27 to Dec 19, 2026: 97 contributions across 28 active days, with at most 19 in one day." />
+</picture>
+
+<sub>A dated snapshot of the public GitHub calendar. <a href="https://github.com/shokoofe-akbari#js-contribution-activity-description">See the live contribution graph</a>.</sub>
